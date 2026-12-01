@@ -1,0 +1,16 @@
+{
+  "displayName": "增量实现",
+  "shortDescription": "以小型可验证的垂直切片构建功能",
+  "longDescription": "将实现拆分为可工作的窄垂直切片，逐片验证，控制修改范围并采用安全默认值。除非用户明确要求，否则不自动提交或推送。",
+  "developerName": "Addy Osmani；Kimi 移植：WestSen2",
+  "tryPrompts": [
+    "将这项功能按窄垂直切片实现，并在每个切片完成后进行验证。",
+    "把这次重构拆成可回退的小改动，不要自动提交或推送。"
+  ],
+  "skillOverrides": {
+    "incremental-implementation": {
+      "displayName": "增量实现",
+      "description": "以小型可验证的垂直切片构建功能"
+    }
+  }
+}

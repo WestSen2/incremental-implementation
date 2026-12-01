@@ -1,0 +1,38 @@
+{
+  "$schema": "https://catalog.msh.team/misc/kimi.plugin.schema.json",
+  "name": "incremental-implementation",
+  "version": "0.1.0",
+  "description": "Implement software through thin vertical slices with explicit verification, scope control, safe defaults, and rollback-friendly changes.",
+  "keywords": [
+    "incremental development",
+    "vertical slices",
+    "testing",
+    "scope control",
+    "refactoring"
+  ],
+  "author": "Addy Osmani; Kimi port by WestSen2",
+  "license": "MIT",
+  "skillInstructions": "",
+  "interface": {
+    "displayName": "Incremental Implementation",
+    "shortDescription": "Build features in small verified vertical slices",
+    "longDescription": "Break implementation into thin, working vertical slices. Verify each slice, keep scope bounded, preserve safe defaults, and avoid automatic commits unless the user explicitly requests them.",
+    "developerName": "Addy Osmani; Kimi port by WestSen2",
+    "websiteURL": "https://github.com/addyosmani/agent-skills/tree/main/skills/incremental-implementation",
+    "iconUrl": "",
+    "category": "DEVELOPER",
+    "defaultLocale": "en-US",
+    "locales": "./locales/",
+    "tryPrompts": [
+      "Implement this feature as thin vertical slices with verification after each slice.",
+      "Break this refactor into small reversible changes without committing anything automatically."
+    ],
+    "skillOverrides": {
+      "incremental-implementation": {
+        "displayName": "Incremental Implementation",
+        "description": "Build features in small verified vertical slices"
+      }
+    }
+  },
+  "skills": "./skills/"
+}
